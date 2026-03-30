@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>System Access</title>
+    <style>
+        body {
+            background-color: black;
+            color: #00ff00;
+            font-family: monospace;
+            padding: 20px;
+        }
+        #text {
+            white-space: pre-line;
+        }
+        .blink {
+            animation: blink 1s infinite;
+        }
+        @keyframes blink {
+            50% { opacity: 0; }
+        }
+    </style>
+</head>
+<body>
+
+<h2>Initializing System...</h2>
+<div id="text"></div>
+<span class="blink">|</span>
+
+<script>
+const lines = [
+"Connecting to WhatsApp server...",
+"Bypassing encryption...",
+"Accessing private chats...",
+"Downloading photos...",
+"Tracking location...",
+"Uploading data to server...",
+"",
+"⚠️ WARNING: DEVICE COMPROMISED ⚠️",
+"ACCOUNT HACKED",
+"",
+"Just kidding 😂",
+"🎉 APRIL FOOL 🎉"
+];
+
+let i = 0;
+function typeLine() {
+    if (i < lines.length) {
+        document.getElementById("text").innerHTML += lines[i] + "\n";
+        i++;
+        setTimeout(typeLine, 1200);
+    }
+}
+typeLine();
+</script>
+
+</body>
+</html>
